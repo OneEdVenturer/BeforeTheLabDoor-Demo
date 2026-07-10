@@ -10,15 +10,17 @@ The full development repository is private.
 ## 🎮 Play the Demo
 The playable MVP is available via GitHub Pages:
 
-👉 https://<your-username>.github.io/BeforeTheLabDoor-Demo/
+👉 https://OneEdVenturer.github.io/BeforeTheLabDoor-Demo/
 
 ---
 
 ## 📸 Screenshots
 See the `/screenshots` folder.
 
-## 🎞️ GIF Playthrough
-See the `/gifs` folder.
+## 🎞️ MP4 Playthrough
+<video width="720" autoplay loop muted playsinline>
+  <source src="docs/playthrough.mp4" type="video/mp4">
+</video>
 
 ---
 
